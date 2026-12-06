@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-05T16:04:00.387175Z",
+  "fetched_at": "2026-12-06T16:05:12.561723Z",
   "source": "Harris County Clerk",
   "date_range": {
-    "from": "2026-11-28",
-    "to": "2026-12-05"
+    "from": "2026-11-29",
+    "to": "2026-12-06"
   },
   "total": 4101,
   "with_address": 939,
